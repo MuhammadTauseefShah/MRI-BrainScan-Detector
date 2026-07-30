@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mri-brain-classifier"
+version = "0.1.0"
+description = "End-to-end PyTorch MRI brain tumor classification portfolio project"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2,<2.7",
+  "torchvision>=0.17,<0.22",
+  "streamlit>=1.35,<2.0",
+  "pillow>=10.0,<12.0",
+  "numpy>=1.26,<3.0",
+  "matplotlib>=3.8,<4.0",
+  "scikit-learn>=1.4,<2.0",
+  "tqdm>=4.66,<5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

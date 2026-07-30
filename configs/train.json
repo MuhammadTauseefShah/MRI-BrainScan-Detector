@@ -1,0 +1,14 @@
+{
+  "data_dir": "data/processed",
+  "artifact_dir": "artifacts",
+  "architecture": "efficientnet_b0",
+  "image_size": 224,
+  "batch_size": 24,
+  "epochs": 12,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "num_workers": 2,
+  "seed": 42,
+  "pretrained": true,
+  "freeze_backbone_epochs": 2
+}
